@@ -56,10 +56,10 @@
    {
     "name": "Crimson Desert",
     "imagePath": "img/crimson.jpg",
-    "totalHours": 147,
+    "totalHours": 155,
     "hasPlatinum": 0,
     "storyInfo": "✅ Story Completed\n⚔️ Hard 3/3",
-    "gameInfo": "📅 𝗝𝘂𝗹𝘆 𝟮𝟬𝟮𝟲 • 𝗔𝗹𝗹 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁𝘀 & 𝟭𝟬𝟬% (𝗛𝗮𝗿𝗱 𝗗𝗶𝗳𝗳𝗶𝗰𝘂𝗹𝘁𝘆) 📅\n➤ Story/Exploration - ⏱️ 147 Hours",
+    "gameInfo": "📅 𝗝𝘂𝗹𝘆 𝟮𝟬𝟮𝟲 • 𝗔𝗹𝗹 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁𝘀 & 𝟭𝟬𝟬% (𝗛𝗮𝗿𝗱 𝗗𝗶𝗳𝗳𝗶𝗰𝘂𝗹𝘁𝘆) 📅\n➤ Story/Exploration - ⏱️ 155 Hours",
     "timeInfo": null
   },
   {
@@ -77,7 +77,7 @@
     "totalHours": 141,
     "hasPlatinum": 0,
     "storyInfo": "✅ Story Completed",
-    "gameInfo": "📅 𝗡𝗼𝘃𝗲𝗺𝗯𝗲𝗿  𝟮𝟬𝟮𝟱  •  𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝘄𝗶𝘁𝗵 𝗢𝗺𝗿𝗶/𝗦𝗼𝗹𝗼 📅\n➤ Multiplayer - ⏱️ 141 Hours\n",
+    "gameInfo": "📅 𝗡𝗼𝘃𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟱  •  𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝘄𝗶𝘁𝗵 𝗢𝗺𝗿𝗶/𝗦𝗼𝗹𝗼 📅\n➤ Multiplayer - ⏱️ 141 Hours\n",
     "timeInfo": null
   },
   {
@@ -146,10 +146,10 @@
   {
     "name": "Battlefield 6",
     "imagePath": "img/bf6.png",
-    "totalHours": 76,
+    "totalHours": 82,
     "hasPlatinum": 0,
-    "storyInfo": "✅ Story Pending",
-    "gameInfo": "📅 𝗔𝘂𝗴𝘂𝘀𝘁 𝟮𝟬𝟮𝟱 • 𝗢𝗽𝗲𝗻 𝗕𝗲𝘁𝗮 📅\n➤ Multiplayer - ⏱️ 10 Hours\n\n📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟱 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝘄𝗶𝘁𝗵 𝗢𝗺𝗿𝗶/𝗦𝗼𝗹𝗼 📅\n➤ Multiplayer - ⏱️ 58 Hours\n➤ Battle Royal - ⏱️ 7 Hours\n\n📅 𝗦𝗲𝗽𝘁𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝗦𝗼𝗹𝗼 📅\n➤ Story - ⏱️ 0 Hours\n➤ Multiplayer - ⏱️ 1 Hours\n➤ Battle Royal - ⏱️ 0 Hours",
+    "storyInfo": null,
+    "gameInfo": "📅 𝗔𝘂𝗴𝘂𝘀𝘁 𝟮𝟬𝟮𝟱 • 𝗢𝗽𝗲𝗻 𝗕𝗲𝘁𝗮 📅\n➤ Multiplayer - ⏱️ 10 Hours\n\n📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟱 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝘄𝗶𝘁𝗵 𝗢𝗺𝗿𝗶/𝗦𝗼𝗹𝗼 📅\n➤ Multiplayer - ⏱️ 58 Hours\n➤ Battle Royal - ⏱️ 7 Hours\n\n📅 𝗦𝗲𝗽𝘁𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝗦𝗼𝗹𝗼 📅\n➤ Story - ⏱️ 7 Hours\n➤ Multiplayer - ⏱️ 4:50 Hours\n➤ Battle Royal - ⏱️ 0:30 Hours",
     "timeInfo": null
   },
     {
@@ -642,10 +642,10 @@
   {
     "name": "Microsoft Flight Simulator 2020",
     "imagePath": "img/flight.png",
-    "totalHours": 5,
+    "totalHours": 7,
     "hasPlatinum": 0,
-    "storyInfo": "No Story",
-    "gameInfo": null,
+    "storyInfo": "No Story - Only Playing with Hootas Joystick",
+    "gameInfo": "📅 𝟮𝟬𝟮𝟯 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Exploration + Achievements - ⏱️ 5 Hour\n\n📅 𝟮𝟬𝟮6 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Exploration + Achievements - ⏱️ 2 Hours",
     "timeInfo": null
   },
   {
@@ -672,7 +672,7 @@
     "totalHours": 2,
     "hasPlatinum": 0,
     "storyInfo": null,
-    "gameInfo": "📅 2023 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story (Not Completed) - ⏱️ 2 Hours",
+    "gameInfo": "📅 𝟮𝟬𝟮𝟯 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story (Not Completed) - ⏱️ 2 Hours",
     "timeInfo": null
   },
   {
@@ -681,7 +681,7 @@
     "totalHours": 2,
     "hasPlatinum": 0,
     "storyInfo": null,
-    "gameInfo": "📅 2024 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story (Not Completed) - ⏱️ 2 Hours",
+    "gameInfo": "📅 𝟮𝟬𝟮𝟰 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story (Not Completed) - ⏱️ 2 Hours",
     "timeInfo": null
   },
   {
@@ -690,15 +690,15 @@
     "totalHours": 1,
     "hasPlatinum": 0,
     "storyInfo": null,
-    "gameInfo": null,
+    "gameInfo": "📅 𝟮𝟬𝟮𝟯 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story (Not Completed) - ⏱️ 1 Hour\n\n📅 ??? • ??? 📅\n➤ Story (Not Completed) - ⏱️ 2 Hours",
     "timeInfo": null
   },
   {
     "name": "Sniper Elite 4",
     "imagePath": "img/sniper4.jpg",
     "totalHours": 10,
-    "hasPlatinum": "✅ Story Completed",
-    "storyInfo": null,
+    "hasPlatinum": 0,
+    "storyInfo": "✅ Story Completed",
     "gameInfo": "📅 𝗡/𝗔 • 𝗣𝗦𝟰 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story - ⏱️ 10 Hours",
     "timeInfo": null
   },
@@ -736,6 +736,15 @@
     "hasPlatinum": 0,
     "storyInfo": "No Story",
     "gameInfo": "📅 𝗝𝘂𝗻𝗲 𝟮𝟬𝟮𝟲  • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story - ⏱️ 0 Hours",
+    "timeInfo": null
+  },
+   {
+    "name": "Aion 2",
+    "imagePath": "img/aion2.png",
+    "totalHours": 0,
+    "hasPlatinum": 0,
+    "storyInfo": null,
+    "gameInfo": "📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗥𝗲𝗹𝗲𝗮𝘀𝗲 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Elyos 'LuciDream' Gladiator — ⏱️ 0 hours",
     "timeInfo": null
   }
  
