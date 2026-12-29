@@ -35,6 +35,15 @@
     "gameInfo": "📅 𝟮𝟬𝟭𝟴 • 𝗢𝗹𝗱 𝗣𝗦𝟰 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story - ⏱️ 30 Hours\n\n📅 𝟮𝟬𝟮𝟬-𝟮𝟬𝟮𝟭 • 𝗔𝗹𝗹 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗺𝗲𝗻𝘁𝘀 & 𝟭𝟬𝟬% 📅\n➤ Story - ⏱️ 165 Hours\n➤ Online - ⏱️ 92 Hours",
     "timeInfo": null
   },
+{
+    "name": "Aion 2",
+    "imagePath": "img/aion2.png",
+    "totalHours": 268,
+    "hasPlatinum": 0,
+    "storyInfo": "✅ Story Completed",
+    "gameInfo": "📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗥𝗲𝗹𝗲𝗮𝘀𝗲 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Elyos 'LuciDream' Gladiator — ⏱️ 241 hours\n➤ Elyos 'MikeLucidium' Gladiator — ⏱️ 27 hours",
+    "timeInfo": null
+  }
   {
     "name": "Playerunknown's Battlegrounds",
     "imagePath": "img/pubg.jpg",
@@ -125,6 +134,15 @@
     "gameInfo": "📅 𝗡𝗼𝘃𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟭 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story — ⏱️ 15 hours\n\n📅 𝟮𝟬𝟮𝟮–𝟮𝟬𝟮𝟯 • 𝗙𝘂𝗹𝗹 𝗣𝗹𝗮𝘆𝘁𝗵𝗿𝗼𝘂𝗴𝗵 (𝗠𝗲𝗱𝗶𝘂𝗺) 📅\n➤ Story — ⏱️ 84 hours",
     "timeInfo": null
   },
+    {
+    "name": "Battlefield 6",
+    "imagePath": "img/bf6.png",
+    "totalHours": 88,
+    "hasPlatinum": 0,
+    "storyInfo": null,
+    "gameInfo": "📅 𝗔𝘂𝗴𝘂𝘀𝘁 𝟮𝟬𝟮𝟱 • 𝗢𝗽𝗲𝗻 𝗕𝗲𝘁𝗮 📅\n➤ Multiplayer - ⏱️ 10 Hours\n\n📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟱 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝘄𝗶𝘁𝗵 𝗢𝗺𝗿𝗶/𝗦𝗼𝗹𝗼 📅\n➤ Multiplayer - ⏱️ 58 Hours\n➤ Battle Royal - ⏱️ 7 Hours\n\n📅 𝗦𝗲𝗽𝘁𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝗦𝗼𝗹𝗼 📅\n➤ Story - ⏱️ 7 Hours\n➤ Multiplayer - ⏱️ 5:00 Hours\n➤ Battle Royal - ⏱️ 1:00 Hours",
+    "timeInfo": null
+  },
   {
     "name": "Elden Ring",
     "imagePath": "img/elden.jpg",
@@ -143,15 +161,7 @@
     "gameInfo": "📅  𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟬 • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story - ⏱️ 28 Hours\n\n📅 𝗔𝗽𝗿𝗶𝗹 𝟮𝟬𝟮𝟰 • 𝗙𝘂𝗹𝗹 𝗣𝗹𝗮𝘆𝘁𝗵𝗿𝗼𝘂𝗴𝗵 (𝗛𝗮𝗿𝗱) 📅\n➤ Story - ⏱️ 24 Hours\n\n📅 𝗝𝘂𝗹𝘆 𝟮𝟬𝟮𝟰 • 𝗡𝗲𝘄 𝗣𝗹𝗮𝘆𝘁𝗵𝗿𝗼𝘂𝗴𝗵 (𝗩𝗲𝗿𝘆 𝗛𝗮𝗿𝗱 / 𝗢𝗻𝗹𝘆 𝗛𝗮𝗰𝗸𝗶𝗻𝗴 𝗮𝗻𝗱 𝗞𝗮𝘁𝗮𝗻𝗮) 📅\n➤ Story (Not Completed) - ⏱️ 28 Hours",
     "timeInfo": null
   },
-  {
-    "name": "Battlefield 6",
-    "imagePath": "img/bf6.png",
-    "totalHours": 82,
-    "hasPlatinum": 0,
-    "storyInfo": null,
-    "gameInfo": "📅 𝗔𝘂𝗴𝘂𝘀𝘁 𝟮𝟬𝟮𝟱 • 𝗢𝗽𝗲𝗻 𝗕𝗲𝘁𝗮 📅\n➤ Multiplayer - ⏱️ 10 Hours\n\n📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟱 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝘄𝗶𝘁𝗵 𝗢𝗺𝗿𝗶/𝗦𝗼𝗹𝗼 📅\n➤ Multiplayer - ⏱️ 58 Hours\n➤ Battle Royal - ⏱️ 7 Hours\n\n📅 𝗦𝗲𝗽𝘁𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 𝗦𝗼𝗹𝗼 📅\n➤ Story - ⏱️ 7 Hours\n➤ Multiplayer - ⏱️ 4:50 Hours\n➤ Battle Royal - ⏱️ 0:30 Hours",
-    "timeInfo": null
-  },
+
     {
     "name": "Battlefield 5",
     "imagePath": "img/bf5.jpg",
@@ -737,15 +747,7 @@
     "storyInfo": "No Story",
     "gameInfo": "📅 𝗝𝘂𝗻𝗲 𝟮𝟬𝟮𝟲  • 𝗙𝗶𝗿𝘀𝘁 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Story - ⏱️ 0 Hours",
     "timeInfo": null
-  },
-   {
-    "name": "Aion 2",
-    "imagePath": "img/aion2.png",
-    "totalHours": 0,
-    "hasPlatinum": 0,
-    "storyInfo": null,
-    "gameInfo": "📅 𝗢𝗰𝘁𝗼𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 • 𝗥𝗲𝗹𝗲𝗮𝘀𝗲 𝗚𝗮𝗺𝗲𝗽𝗹𝗮𝘆 📅\n➤ Elyos 'LuciDream' Gladiator — ⏱️ 0 hours",
-    "timeInfo": null
   }
+   
  
 ]
